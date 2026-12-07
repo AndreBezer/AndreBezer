@@ -51,13 +51,9 @@ Estou em busca de uma oportunidade de **estágio ou vaga júnior** na área.
 ## 📊 GitHub Stats
 
 <div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=andrebezer&show_icons=true&theme=radical&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=7C3AED&border_color=4C1D95&count_private=true" alt="Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrebezer&layout=compact&langs_count=6&bg_color=0d1117&title_color=A78BFA&text_color=C9D1D9&border_color=4C1D95" alt="Linguagens" />
-
+  
 <img src="https://streak-stats.demolab.com?user=andrebezer&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF&stroke=4C1D95&border=4C1D95" alt="Streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=andrebezer&bg_color=0d1117&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true" width="95%" alt="Activity Graph" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,19,25&height=90&section=footer" />
 
